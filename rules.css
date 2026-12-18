@@ -1,0 +1,151 @@
+@font-face {
+    font-family: CherryBombOne;
+    src: url(font/CherryBombOne-Regular.woff2);
+}
+
+@font-face {
+    font-family: SlackeyRegular;
+    src: url(font/Slackey-Regular.woff2);
+}
+
+@font-face {
+    font-family: SolitreoRegular;
+    src: url(font/Solitreo-Regular.woff2);
+}
+
+@font-face {
+    font-family: DarumadropOne;
+    src: url(font/DarumadropOne-Regular.woff2);
+}
+
+body {
+    background-color:#ececf0;
+}
+
+#container {
+    width: 960px;
+    margin:auto;
+    padding: 5px;
+    border: 1px solid #334b89;
+    background-color: #fdfcfe;
+}
+
+#header {
+    height:30px;
+    background-color:#1f1e89;
+    text-align: right;
+    padding: 5px;
+}
+
+.receipt {
+    margin: 0px;
+    color: #fff;
+    font-family: SlackeyRegular;
+    font-size:0.88rem;
+}
+
+h1, h2 {
+    letter-spacing: 4px;
+    text-align: center;
+    font-family: SlackeyRegular;
+}
+
+h1 {
+    margin-top: 2px;
+    margin-bottom: 0px;
+    color: #d13632;
+    font-size:3em;
+}
+
+h2{
+    color:#395dea;
+    font-size:2em;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+hr {
+    color:#647399;
+    border-style: dashed;
+}
+
+ul {
+    list-style-image: url(images/star.png);
+}
+
+li {
+    font-family: CherryBombOne;
+    font-size: 1.2rem;
+}
+
+.credit {
+    font-family: SolitreoRegular;
+    font-size:1rem;
+}
+
+a:link {
+    color: #1f1e89;
+}
+
+a:hover {
+    color: #e8a82c;
+    font-size: 1.3rem;
+}
+
+a:visited {
+    color: #7e8db4;
+}
+
+p {
+    font-family: SolitreoRegular;
+}
+
+#mainimage {
+    background-color:#e8a82c;
+    width: 400px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 3px;
+    margin: auto;
+}
+
+#image, #barcode {
+    text-align: center;
+}
+
+.name {
+    width:180px;
+    text-align: center;
+    border: 1px solid #334b89;
+    border-radius: 8px;
+    margin-top: 0px;
+    margin-left: 10px;
+    margin-bottom: 0px;
+    padding: 1px;
+    font-family: DarumadropOne;
+}
+
+#description {
+    border: 1px solid #334b89;
+    border-radius: 10px;
+    padding: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 25px;
+}
+
+.date {
+    text-align:right;
+    margin-right: 10px;
+    margin-top: 0px;
+}
+
+#info {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+audio {
+    background-color: #e8a82c;
+    padding: 5px;
+}
